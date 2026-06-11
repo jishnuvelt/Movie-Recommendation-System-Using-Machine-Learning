@@ -1,0 +1,13 @@
+movie_id,title,genres
+1,The Matrix,Action|Sci-Fi
+2,Inception,Action|Sci-Fi|Thriller
+3,Interstellar,Adventure|Drama|Sci-Fi
+4,The Dark Knight,Action|Crime|Drama
+5,The Godfather,Crime|Drama
+6,Pulp Fiction,Crime|Drama
+7,Forrest Gump,Comedy|Drama|Romance
+8,Toy Story,Animation|Comedy|Family
+9,Finding Nemo,Animation|Adventure|Comedy
+10,The Shawshank Redemption,Drama
+11,Avengers: Endgame,Action|Adventure|Sci-Fi
+12,Parasite,Comedy|Drama|Thriller
